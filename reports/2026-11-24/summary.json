@@ -1,0 +1,92 @@
+{
+  "server": {
+    "total": 1700,
+    "top": [
+      [
+        "SecurityError @ document-events.js: sendQuery/<",
+        754
+      ],
+      [
+        "TypeError @ console-messages.js: sendQuery/<",
+        128
+      ],
+      [
+        "ReferenceError @ devtools-server.js: sendQuery/<",
+        114
+      ],
+      [
+        "out of memory @ unknown: sendQuery/<",
+        92
+      ],
+      [
+        "InvalidStateError @ unknown: sendQuery/<",
+        66
+      ],
+      [
+        "TypeError @ node.js: get isScrollable",
+        65
+      ],
+      [
+        "TypeError @ window-global.js: sendQuery/<",
+        65
+      ],
+      [
+        "TypeError @ document-events.js: sendQuery/<",
+        52
+      ],
+      [
+        "TypeError @ WeakMapMap.js: set",
+        43
+      ],
+      [
+        "out of memory @ unknown: onPacket/<",
+        35
+      ]
+    ]
+  },
+  "component": {
+    "total": 405,
+    "top": [
+      [
+        "Invariant Violation in AnimationListContainer",
+        137
+      ],
+      [
+        "TypeError in ConsoleSettings",
+        120
+      ],
+      [
+        "TypeError in HTMLPreview",
+        20
+      ],
+      [
+        "TypeError in MenuButton",
+        12
+      ],
+      [
+        "undefined in RequestListContentComponent",
+        12
+      ],
+      [
+        "NS_ERROR_MALFORMED_URI in HTMLPreview",
+        10
+      ],
+      [
+        "TypeError in KeyframesProgressBar",
+        9
+      ],
+      [
+        "InternalError in Connect(MonitorPanel)",
+        7
+      ],
+      [
+        "TypeError in RequestListColumnWaterfall",
+        5
+      ],
+      [
+        "InternalError in EvaluationContextSelector",
+        5
+      ]
+    ]
+  }
+}

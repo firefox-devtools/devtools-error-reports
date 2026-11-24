@@ -1,0 +1,47 @@
+{
+  "server": {
+    "total": 152,
+    "top": [
+      [
+        "undefined: _getDebugTargetData",
+        39
+      ],
+      [
+        "SecurityError: listen",
+        35
+      ],
+      [
+        "undefined: getItemOnError",
+        27
+      ],
+      [
+        "out of memory: onPacket/<",
+        21
+      ],
+      [
+        "InvalidStateError: onNewTargetActor",
+        11
+      ],
+      [
+        "TypeError: watch",
+        4
+      ],
+      [
+        "SecurityError: watch",
+        3
+      ],
+      [
+        "out of memory: onPacket/<",
+        2
+      ],
+      [
+        "out of memory: onPacket/<",
+        2
+      ],
+      [
+        "InternalError: isAbsoluteURI",
+        2
+      ]
+    ]
+  }
+}

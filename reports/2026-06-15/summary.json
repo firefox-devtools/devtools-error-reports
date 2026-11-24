@@ -1,0 +1,92 @@
+{
+  "component": {
+    "total": 504,
+    "top": [
+      [
+        "TypeError in ConsoleSettings",
+        144
+      ],
+      [
+        "TypeError in EvaluationContextSelector",
+        137
+      ],
+      [
+        "undefined in RequestListContentComponent",
+        20
+      ],
+      [
+        "TypeError in HTMLPreview",
+        20
+      ],
+      [
+        "undefined in Connect(MonitorPanel)",
+        13
+      ],
+      [
+        "InternalError in ResponsePanel",
+        10
+      ],
+      [
+        "undefined in JSTerm",
+        10
+      ],
+      [
+        "TypeError in MenuButton",
+        10
+      ],
+      [
+        "TypeError in Outline",
+        7
+      ],
+      [
+        "undefined in button",
+        6
+      ]
+    ]
+  },
+  "server": {
+    "total": 3751,
+    "top": [
+      [
+        "TypeError @ WeakMapMap.js: set",
+        1007
+      ],
+      [
+        "SecurityError @ document-events.js: onWindowReady",
+        835
+      ],
+      [
+        "Error @ async-storage.js: getItemOnError",
+        642
+      ],
+      [
+        "out of memory @ unknown: onPacket/<",
+        282
+      ],
+      [
+        "TypeError @ console-messages.js: watch",
+        187
+      ],
+      [
+        "InvalidStateError @ unknown: onNewTargetActor",
+        85
+      ],
+      [
+        "TypeError @ document-events.js: listen",
+        63
+      ],
+      [
+        "InternalError @ DevToolsUtils.js: isAbsoluteURI",
+        62
+      ],
+      [
+        "SecurityError @ document-events.js: listen",
+        54
+      ],
+      [
+        "TypeError @ toolbox.js: _getDebugTargetData",
+        51
+      ]
+    ]
+  }
+}

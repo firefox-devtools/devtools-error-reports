@@ -1,0 +1,92 @@
+{
+  "component": {
+    "total": 303,
+    "top": [
+      [
+        "TypeError in ConsoleSettings",
+        127
+      ],
+      [
+        "TypeError in HTMLPreview",
+        22
+      ],
+      [
+        "undefined in RequestListContentComponent",
+        19
+      ],
+      [
+        "TypeError in MenuButton",
+        10
+      ],
+      [
+        "TypeError in Editor",
+        8
+      ],
+      [
+        "InternalError in RequestListColumnInitiator",
+        8
+      ],
+      [
+        "TypeError in KeyframesProgressBar",
+        7
+      ],
+      [
+        "undefined in RequestListColumnFile",
+        6
+      ],
+      [
+        "undefined in Connect(MonitorPanel)",
+        6
+      ],
+      [
+        "TypeError in RequestListColumnWaterfall",
+        6
+      ]
+    ]
+  },
+  "server": {
+    "total": 3346,
+    "top": [
+      [
+        "SecurityError @ document-events.js: sendQuery/<",
+        1019
+      ],
+      [
+        "TypeError @ node.js: get isScrollable",
+        956
+      ],
+      [
+        "out of memory @ unknown: sendQuery/<",
+        210
+      ],
+      [
+        "TypeError @ console-messages.js: sendQuery/<",
+        201
+      ],
+      [
+        "Error @ Front.js: baseFrontClassDestroy",
+        165
+      ],
+      [
+        "TypeError @ WeakMapMap.js: set",
+        155
+      ],
+      [
+        "InvalidStateError @ unknown: sendQuery/<",
+        101
+      ],
+      [
+        "TypeError @ document-events.js: sendQuery/<",
+        83
+      ],
+      [
+        "TypeError @ window-global.js: sendQuery/<",
+        62
+      ],
+      [
+        "TypeError @ inspector.js: #getDefaultNodeForSelection/defaultNodeSelectors<",
+        59
+      ]
+    ]
+  }
+}

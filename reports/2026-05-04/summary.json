@@ -1,0 +1,47 @@
+{
+  "server": {
+    "total": 3355,
+    "top": [
+      [
+        "undefined: _getDebugTargetData",
+        914
+      ],
+      [
+        "SecurityError: listen",
+        878
+      ],
+      [
+        "undefined: getItemOnError",
+        458
+      ],
+      [
+        "out of memory: onPacket/<",
+        292
+      ],
+      [
+        "TypeError: watch",
+        152
+      ],
+      [
+        "SecurityError: watch",
+        142
+      ],
+      [
+        "InvalidStateError: onNewTargetActor",
+        103
+      ],
+      [
+        "out of memory: onPacket/<",
+        55
+      ],
+      [
+        "undefined: set",
+        46
+      ],
+      [
+        "TypeError: listen",
+        37
+      ]
+    ]
+  }
+}

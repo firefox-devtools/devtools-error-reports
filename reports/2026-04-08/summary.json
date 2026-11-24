@@ -1,0 +1,47 @@
+{
+  "server": {
+    "total": 3184,
+    "top": [
+      [
+        "SecurityError: listen",
+        867
+      ],
+      [
+        "undefined: _getDebugTargetData",
+        843
+      ],
+      [
+        "undefined: getItemOnError",
+        491
+      ],
+      [
+        "out of memory: onPacket/<",
+        263
+      ],
+      [
+        "SecurityError: watch",
+        124
+      ],
+      [
+        "TypeError: watch",
+        117
+      ],
+      [
+        "InvalidStateError: onNewTargetActor",
+        89
+      ],
+      [
+        "undefined: focusInput",
+        74
+      ],
+      [
+        "TypeError: listen",
+        44
+      ],
+      [
+        "AbortError: onPacket/<",
+        43
+      ]
+    ]
+  }
+}

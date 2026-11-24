@@ -1,0 +1,92 @@
+{
+  "component": {
+    "total": 318,
+    "top": [
+      [
+        "TypeError in ConsoleSettings",
+        113
+      ],
+      [
+        "TypeError in HTMLPreview",
+        27
+      ],
+      [
+        "undefined in RequestListContentComponent",
+        15
+      ],
+      [
+        "undefined in JSTerm",
+        12
+      ],
+      [
+        "InternalError in ResponsePanel",
+        11
+      ],
+      [
+        "NS_ERROR_MALFORMED_URI in HTMLPreview",
+        11
+      ],
+      [
+        "TypeError in MenuButton",
+        9
+      ],
+      [
+        "TypeError in ToolboxToolbar",
+        8
+      ],
+      [
+        "undefined in Connect(MonitorPanel)",
+        7
+      ],
+      [
+        "TypeError in RequestListColumnWaterfall",
+        5
+      ]
+    ]
+  },
+  "server": {
+    "total": 2793,
+    "top": [
+      [
+        "TypeError @ WeakMapMap.js: set",
+        905
+      ],
+      [
+        "SecurityError @ document-events.js: sendQuery/<",
+        708
+      ],
+      [
+        "TypeError @ event-collector.js: getDOMListeners",
+        360
+      ],
+      [
+        "out of memory @ unknown: sendQuery/<",
+        164
+      ],
+      [
+        "TypeError @ console-messages.js: sendQuery/<",
+        127
+      ],
+      [
+        "InvalidStateError @ unknown: sendQuery/<",
+        79
+      ],
+      [
+        "Error @ Front.js: baseFrontClassDestroy",
+        49
+      ],
+      [
+        "TypeError @ document-events.js: sendQuery/<",
+        41
+      ],
+      [
+        "out of memory @ unknown: onPacket/<",
+        38
+      ],
+      [
+        "AbortError @ unknown: onPacket/<",
+        35
+      ]
+    ]
+  }
+}

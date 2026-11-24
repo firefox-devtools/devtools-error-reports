@@ -1,0 +1,92 @@
+{
+  "component": {
+    "total": 322,
+    "top": [
+      [
+        "TypeError in ConsoleSettings",
+        92
+      ],
+      [
+        "TypeError in HTMLPreview",
+        34
+      ],
+      [
+        "TypeError in ConsoleSettings",
+        25
+      ],
+      [
+        "NS_ERROR_MALFORMED_URI in HTMLPreview",
+        15
+      ],
+      [
+        "InternalError in ResponsePanel",
+        15
+      ],
+      [
+        "undefined in RequestListContentComponent",
+        14
+      ],
+      [
+        "TypeError in HTMLPreview",
+        12
+      ],
+      [
+        "TypeError in MenuButton",
+        10
+      ],
+      [
+        "TypeError in RequestListColumnWaterfall",
+        7
+      ],
+      [
+        "undefined in ResponsePanel",
+        7
+      ]
+    ]
+  },
+  "server": {
+    "total": 4519,
+    "top": [
+      [
+        "Error @ Front.js: baseFrontClassDestroy",
+        815
+      ],
+      [
+        "TypeError @ WeakMapMap.js: set",
+        778
+      ],
+      [
+        "SecurityError @ document-events.js: sendQuery/<",
+        755
+      ],
+      [
+        "TypeError @ inspector.js: #getDefaultNodeForSelection/defaultNodeSelectors<",
+        322
+      ],
+      [
+        "TypeError @ node.js: get isScrollable",
+        258
+      ],
+      [
+        "out of memory @ unknown: sendQuery/<",
+        156
+      ],
+      [
+        "TypeError @ event-collector.js: getDOMListeners",
+        153
+      ],
+      [
+        "TypeError @ console-messages.js: sendQuery/<",
+        143
+      ],
+      [
+        "SecurityError @ document-events.js: sendQuery/<",
+        135
+      ],
+      [
+        "SecurityError @ event-collector.js: getDOMListeners",
+        118
+      ]
+    ]
+  }
+}

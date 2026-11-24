@@ -1,0 +1,84 @@
+{
+  "component": {
+    "total": 15,
+    "top": [
+      [
+        "TypeError in EvaluationContextSelector",
+        4
+      ],
+      [
+        "TypeError in JSTerm",
+        3
+      ],
+      [
+        "TypeError in ConsoleSettings",
+        2
+      ],
+      [
+        "TypeError in MenuButton",
+        2
+      ],
+      [
+        "TypeError in HTMLPreview",
+        1
+      ],
+      [
+        "InternalError in MenuList",
+        1
+      ],
+      [
+        "TypeError in Breakpoints",
+        1
+      ],
+      [
+        "TypeError in JSTerm",
+        1
+      ]
+    ]
+  },
+  "server": {
+    "total": 151,
+    "top": [
+      [
+        "undefined: _getDebugTargetData",
+        50
+      ],
+      [
+        "SecurityError: listen",
+        30
+      ],
+      [
+        "undefined: getItemOnError",
+        19
+      ],
+      [
+        "out of memory: onPacket/<",
+        14
+      ],
+      [
+        "InvalidStateError: onNewTargetActor",
+        7
+      ],
+      [
+        "ReferenceError: buildResource",
+        6
+      ],
+      [
+        "AbortError: onPacket/<",
+        6
+      ],
+      [
+        "Error: load",
+        5
+      ],
+      [
+        "TypeError: watch",
+        3
+      ],
+      [
+        "SecurityError: watch",
+        3
+      ]
+    ]
+  }
+}

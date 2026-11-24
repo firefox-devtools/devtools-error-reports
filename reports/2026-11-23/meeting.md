@@ -1,0 +1,5 @@
+- Toolbox errors ([dashboard](https://sql.telemetry.mozilla.org/dashboard/devtools-toolbox-errors)):
+  - **Startup errors** ([full report](https://gist.github.com/juliandescottes/b36728b0654a9cb567da1fca84907656)) : 1700 errors recorded from 2026-08-03 19:09 to 2026-11-22 23:01. Top issues: SecurityError @ document-events.js: sendQuery/< (754 errors), TypeError @ console-messages.js: sendQuery/< (128 errors), ReferenceError @ devtools-server.js: sendQuery/< (114 errors)
+    - **TODO**: comment on the trend.
+  - **Component errors** ([full report](https://gist.github.com/juliandescottes/2b36405b2cc621761af8dfa7f4a79c9c)) : 405 errors recorded from 2026-10-02 06:35 to 2026-11-22 23:44. Top issues: Invariant Violation in AnimationListContainer (137 errors), TypeError in ConsoleSettings (120 errors), TypeError in HTMLPreview (20 errors).
+    - **TODO**: comment on the trend.

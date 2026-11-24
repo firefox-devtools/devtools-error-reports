@@ -1,0 +1,92 @@
+{
+  "server": {
+    "total": 3812,
+    "top": [
+      [
+        "TypeError: _getDebugTargetData",
+        1028
+      ],
+      [
+        "SecurityError: listen",
+        962
+      ],
+      [
+        "Error: getItemOnError",
+        525
+      ],
+      [
+        "out of memory: onPacket/<",
+        340
+      ],
+      [
+        "TypeError: watch",
+        178
+      ],
+      [
+        "SecurityError: watch",
+        125
+      ],
+      [
+        "InvalidStateError: onNewTargetActor",
+        112
+      ],
+      [
+        "out of memory: onPacket/<",
+        58
+      ],
+      [
+        "TypeError: listen",
+        56
+      ],
+      [
+        "TypeError: set",
+        43
+      ]
+    ]
+  },
+  "component": {
+    "total": 803,
+    "top": [
+      [
+        "TypeError in EvaluationContextSelector",
+        405
+      ],
+      [
+        "TypeError in ConsoleSettings",
+        217
+      ],
+      [
+        "TypeError in HTMLPreview",
+        21
+      ],
+      [
+        "TypeError in MenuButton",
+        17
+      ],
+      [
+        "undefined in RequestListContentComponent",
+        14
+      ],
+      [
+        "undefined in JSTerm",
+        10
+      ],
+      [
+        "undefined in Connect(MonitorPanel)",
+        10
+      ],
+      [
+        "TypeError in ToolboxToolbar",
+        8
+      ],
+      [
+        "TypeError in ResponsePanel",
+        8
+      ],
+      [
+        "InternalError in ResponsePanel",
+        7
+      ]
+    ]
+  }
+}

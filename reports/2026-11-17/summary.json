@@ -1,0 +1,92 @@
+{
+  "component": {
+    "total": 438,
+    "top": [
+      [
+        "Invariant Violation in AnimationListContainer",
+        148
+      ],
+      [
+        "TypeError in ConsoleSettings",
+        109
+      ],
+      [
+        "TypeError in HTMLPreview",
+        48
+      ],
+      [
+        "undefined in RequestListContentComponent",
+        16
+      ],
+      [
+        "TypeError in MenuButton",
+        9
+      ],
+      [
+        "TypeError in ResponsePanel",
+        8
+      ],
+      [
+        "undefined in ResponsePanel",
+        5
+      ],
+      [
+        "undefined in LazyMessageList",
+        5
+      ],
+      [
+        "InternalError in EvaluationContextSelector",
+        5
+      ],
+      [
+        "undefined in Connect(MonitorPanel)",
+        5
+      ]
+    ]
+  },
+  "server": {
+    "total": 1858,
+    "top": [
+      [
+        "SecurityError @ document-events.js: sendQuery/<",
+        827
+      ],
+      [
+        "TypeError @ node.js: get isScrollable",
+        146
+      ],
+      [
+        "out of memory @ unknown: sendQuery/<",
+        143
+      ],
+      [
+        "TypeError @ console-messages.js: sendQuery/<",
+        113
+      ],
+      [
+        "ReferenceError @ devtools-server.js: sendQuery/<",
+        99
+      ],
+      [
+        "TypeError @ WeakMapMap.js: set",
+        59
+      ],
+      [
+        "InvalidStateError @ unknown: sendQuery/<",
+        56
+      ],
+      [
+        "TypeError @ document-events.js: sendQuery/<",
+        47
+      ],
+      [
+        "out of memory @ unknown: onPacket/<",
+        37
+      ],
+      [
+        "Error @ unknown: sendQuery/<",
+        35
+      ]
+    ]
+  }
+}

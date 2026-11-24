@@ -1,0 +1,92 @@
+{
+  "component": {
+    "total": 163,
+    "top": [
+      [
+        "TypeError in EvaluationContextSelector",
+        64
+      ],
+      [
+        "TypeError in ConsoleSettings",
+        37
+      ],
+      [
+        "TypeError in HTMLPreview",
+        8
+      ],
+      [
+        "InternalError in ResponsePanel",
+        7
+      ],
+      [
+        "undefined in JSTerm",
+        5
+      ],
+      [
+        "undefined in RequestListContentComponent",
+        3
+      ],
+      [
+        "InternalError in EvaluationContextSelector",
+        2
+      ],
+      [
+        "TypeError in MenuButton",
+        2
+      ],
+      [
+        "undefined in ToolboxTab",
+        2
+      ],
+      [
+        "TypeError in ToolboxToolbar",
+        2
+      ]
+    ]
+  },
+  "server": {
+    "total": 1239,
+    "top": [
+      [
+        "SecurityError: listen",
+        351
+      ],
+      [
+        "undefined: _getDebugTargetData",
+        328
+      ],
+      [
+        "out of memory: onPacket/<",
+        122
+      ],
+      [
+        "undefined: getItemOnError",
+        108
+      ],
+      [
+        "TypeError: watch",
+        52
+      ],
+      [
+        "TypeError: form",
+        52
+      ],
+      [
+        "SecurityError: watch",
+        51
+      ],
+      [
+        "InvalidStateError: onNewTargetActor",
+        28
+      ],
+      [
+        "TypeError: listen",
+        16
+      ],
+      [
+        "undefined: generateRequestMethods/</frontProto[name]",
+        14
+      ]
+    ]
+  }
+}

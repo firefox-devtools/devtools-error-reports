@@ -1,0 +1,92 @@
+{
+  "component": {
+    "total": 475,
+    "top": [
+      [
+        "TypeError in ConsoleSettings",
+        148
+      ],
+      [
+        "TypeError in EvaluationContextSelector",
+        115
+      ],
+      [
+        "TypeError in HTMLPreview",
+        30
+      ],
+      [
+        "TypeError in MenuButton",
+        27
+      ],
+      [
+        "undefined in Connect(MonitorPanel)",
+        14
+      ],
+      [
+        "undefined in RequestListContentComponent",
+        12
+      ],
+      [
+        "TypeError in HTMLPreview",
+        12
+      ],
+      [
+        "TypeError in ToolboxToolbar",
+        10
+      ],
+      [
+        "TypeError in MenuButton",
+        8
+      ],
+      [
+        "InternalError in Connect(MonitorPanel)",
+        7
+      ]
+    ]
+  },
+  "server": {
+    "total": 4086,
+    "top": [
+      [
+        "TypeError @ WeakMapMap.js: set",
+        1134
+      ],
+      [
+        "SecurityError @ document-events.js: onWindowReady",
+        572
+      ],
+      [
+        "Error @ async-storage.js: getItemOnError",
+        535
+      ],
+      [
+        "InternalError @ unknown: sendQuery/<",
+        340
+      ],
+      [
+        "SecurityError @ unknown: sendQuery/<",
+        305
+      ],
+      [
+        "out of memory @ unknown: onPacket/<",
+        221
+      ],
+      [
+        "TypeError @ console-messages.js: watch",
+        122
+      ],
+      [
+        "TypeError @ event-collector.js: getDOMListeners",
+        94
+      ],
+      [
+        "TypeError @ unknown: sendQuery/<",
+        82
+      ],
+      [
+        "out of memory @ unknown: sendQuery/<",
+        63
+      ]
+    ]
+  }
+}

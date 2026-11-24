@@ -1,0 +1,5 @@
+- Toolbox errors ([dashboard](https://sql.telemetry.mozilla.org/dashboard/devtools-toolbox-errors)):
+  - **Startup errors** ([full report](https://gist.github.com/juliandescottes/cfa02060753d1a4b37aa66183df02a34)) : 2109 errors recorded from 2026-09-12 15:31 to 2026-11-01 23:50. Top issues: SecurityError @ document-events.js: sendQuery/< (993 errors), TypeError @ node.js: get isScrollable (268 errors), out of memory @ unknown: sendQuery/< (153 errors)
+    - **TODO**: comment on the trend.
+  - **Component errors** ([full report](https://gist.github.com/juliandescottes/c89df635877149264d470df494dfcffd)) : 391 errors recorded from 2026-09-17 14:19 to 2026-11-04 11:10. Top issues: TypeError in ConsoleSettings (107 errors), TypeError in HTMLPreview (65 errors), Invariant Violation in AnimationListContainer (55 errors).
+    - **TODO**: comment on the trend.

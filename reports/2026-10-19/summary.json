@@ -1,0 +1,92 @@
+{
+  "component": {
+    "total": 310,
+    "top": [
+      [
+        "TypeError in ConsoleSettings",
+        118
+      ],
+      [
+        "TypeError in HTMLPreview",
+        28
+      ],
+      [
+        "InternalError in ResponsePanel",
+        18
+      ],
+      [
+        "undefined in RequestListContentComponent",
+        16
+      ],
+      [
+        "TypeError in MenuButton",
+        13
+      ],
+      [
+        "undefined in JSTerm",
+        12
+      ],
+      [
+        "Invariant Violation in AnimationListContainer",
+        9
+      ],
+      [
+        "TypeError in Editor",
+        9
+      ],
+      [
+        "InternalError in Connect(MonitorPanel)",
+        8
+      ],
+      [
+        "InternalError in ResponsePanel",
+        7
+      ]
+    ]
+  },
+  "server": {
+    "total": 2527,
+    "top": [
+      [
+        "SecurityError @ document-events.js: sendQuery/<",
+        1180
+      ],
+      [
+        "TypeError @ node.js: get isScrollable",
+        247
+      ],
+      [
+        "TypeError @ console-messages.js: sendQuery/<",
+        163
+      ],
+      [
+        "out of memory @ unknown: sendQuery/<",
+        162
+      ],
+      [
+        "InvalidStateError @ unknown: sendQuery/<",
+        95
+      ],
+      [
+        "TypeError @ WeakMapMap.js: set",
+        83
+      ],
+      [
+        "TypeError @ document-events.js: sendQuery/<",
+        82
+      ],
+      [
+        "Error @ Front.js: baseFrontClassDestroy",
+        73
+      ],
+      [
+        "NS_ERROR_NOT_INITIALIZED @ toolbox.js: showLocalModeNotice",
+        61
+      ],
+      [
+        "out of memory @ unknown: onPacket/<",
+        45
+      ]
+    ]
+  }
+}

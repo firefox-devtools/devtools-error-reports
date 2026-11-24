@@ -1,0 +1,92 @@
+{
+  "component": {
+    "total": 370,
+    "top": [
+      [
+        "TypeError in ConsoleSettings",
+        174
+      ],
+      [
+        "TypeError in HTMLPreview",
+        17
+      ],
+      [
+        "undefined in RequestListContentComponent",
+        16
+      ],
+      [
+        "InternalError in ResponsePanel",
+        13
+      ],
+      [
+        "TypeError in ConsoleSettings",
+        10
+      ],
+      [
+        "TypeError in MenuButton",
+        9
+      ],
+      [
+        "undefined in ToolboxTab",
+        8
+      ],
+      [
+        "undefined in JSTerm",
+        7
+      ],
+      [
+        "TypeError in ToolboxToolbar",
+        5
+      ],
+      [
+        "NS_ERROR_MALFORMED_URI in HTMLPreview",
+        5
+      ]
+    ]
+  },
+  "server": {
+    "total": 5080,
+    "top": [
+      [
+        "TypeError @ WeakMapMap.js: set",
+        893
+      ],
+      [
+        "Error @ Front.js: baseFrontClassDestroy",
+        845
+      ],
+      [
+        "SecurityError @ document-events.js: sendQuery/<",
+        795
+      ],
+      [
+        "TypeError @ node.js: get isScrollable",
+        531
+      ],
+      [
+        "TypeError @ event-collector.js: getDOMListeners",
+        486
+      ],
+      [
+        "TypeError @ inspector.js: #getDefaultNodeForSelection/defaultNodeSelectors<",
+        322
+      ],
+      [
+        "out of memory @ unknown: sendQuery/<",
+        185
+      ],
+      [
+        "TypeError @ console-messages.js: sendQuery/<",
+        158
+      ],
+      [
+        "TypeError @ window-global.js: sendQuery/<",
+        91
+      ],
+      [
+        "InvalidStateError @ unknown: sendQuery/<",
+        82
+      ]
+    ]
+  }
+}

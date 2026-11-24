@@ -1,0 +1,92 @@
+{
+  "component": {
+    "total": 391,
+    "top": [
+      [
+        "TypeError in ConsoleSettings",
+        107
+      ],
+      [
+        "TypeError in HTMLPreview",
+        65
+      ],
+      [
+        "Invariant Violation in AnimationListContainer",
+        55
+      ],
+      [
+        "InternalError in EvaluationContextSelector",
+        21
+      ],
+      [
+        "undefined in RequestListContentComponent",
+        15
+      ],
+      [
+        "undefined in Connect(MonitorPanel)",
+        12
+      ],
+      [
+        "InternalError in Connect(MonitorPanel)",
+        11
+      ],
+      [
+        "SyntaxError in MenuButton",
+        9
+      ],
+      [
+        "undefined in RequestListColumnFile",
+        6
+      ],
+      [
+        "TypeError in MenuButton",
+        6
+      ]
+    ]
+  },
+  "server": {
+    "total": 2109,
+    "top": [
+      [
+        "SecurityError @ document-events.js: sendQuery/<",
+        993
+      ],
+      [
+        "TypeError @ node.js: get isScrollable",
+        268
+      ],
+      [
+        "out of memory @ unknown: sendQuery/<",
+        153
+      ],
+      [
+        "TypeError @ console-messages.js: sendQuery/<",
+        144
+      ],
+      [
+        "InvalidStateError @ unknown: sendQuery/<",
+        74
+      ],
+      [
+        "TypeError @ WeakMapMap.js: set",
+        64
+      ],
+      [
+        "TypeError @ document-events.js: sendQuery/<",
+        59
+      ],
+      [
+        "Error @ Front.js: baseFrontClassDestroy",
+        35
+      ],
+      [
+        "out of memory @ unknown: onPacket/<",
+        34
+      ],
+      [
+        "Error @ FrontClassWithSpec.js: generateRequestMethods/</frontProto[name]",
+        31
+      ]
+    ]
+  }
+}

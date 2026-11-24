@@ -1,0 +1,31 @@
+name: Weekly report
+
+on:
+  schedule:
+    # Redash refreshes the queries on Mondays at 05:00 UTC.
+    - cron: "0 7 * * 1"
+  workflow_dispatch:
+    inputs:
+      allow_stale:
+        description: "Accept Redash results older than 2 days"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 weekly.py ${{ inputs.allow_stale && '--allow-stale' || '' }}
+        env:
+          REDASH_SERVER_QUERY_KEY: ${{ secrets.REDASH_SERVER_QUERY_KEY }}
+          REDASH_COMPONENT_QUERY_KEY: ${{ secrets.REDASH_COMPONENT_QUERY_KEY }}
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add reports
+          git diff --cached --quiet || git commit -m "Report for $(date -u +%F)"
+          git push

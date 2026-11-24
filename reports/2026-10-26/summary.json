@@ -1,0 +1,92 @@
+{
+  "component": {
+    "total": 437,
+    "top": [
+      [
+        "TypeError in ConsoleSettings",
+        129
+      ],
+      [
+        "TypeError in HTMLPreview",
+        96
+      ],
+      [
+        "Invariant Violation in AnimationListContainer",
+        20
+      ],
+      [
+        "InternalError in EvaluationContextSelector",
+        18
+      ],
+      [
+        "undefined in RequestListContentComponent",
+        14
+      ],
+      [
+        "InternalError in Connect(MonitorPanel)",
+        13
+      ],
+      [
+        "TypeError in ToolboxToolbar",
+        11
+      ],
+      [
+        "undefined in Connect(MonitorPanel)",
+        10
+      ],
+      [
+        "ReferenceError in Breakpoint",
+        9
+      ],
+      [
+        "undefined in JSTerm",
+        8
+      ]
+    ]
+  },
+  "server": {
+    "total": 2650,
+    "top": [
+      [
+        "SecurityError @ document-events.js: sendQuery/<",
+        1262
+      ],
+      [
+        "TypeError @ node.js: get isScrollable",
+        386
+      ],
+      [
+        "TypeError @ console-messages.js: sendQuery/<",
+        166
+      ],
+      [
+        "out of memory @ unknown: sendQuery/<",
+        147
+      ],
+      [
+        "TypeError @ document-events.js: sendQuery/<",
+        94
+      ],
+      [
+        "InvalidStateError @ unknown: sendQuery/<",
+        88
+      ],
+      [
+        "TypeError @ WeakMapMap.js: set",
+        83
+      ],
+      [
+        "Error @ Front.js: baseFrontClassDestroy",
+        56
+      ],
+      [
+        "NS_ERROR_NOT_INITIALIZED @ toolbox.js: showLocalModeNotice",
+        32
+      ],
+      [
+        "Error @ FrontClassWithSpec.js: generateRequestMethods/</frontProto[name]",
+        27
+      ]
+    ]
+  }
+}

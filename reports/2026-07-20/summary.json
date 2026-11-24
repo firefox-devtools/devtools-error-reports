@@ -1,0 +1,92 @@
+{
+  "component": {
+    "total": 335,
+    "top": [
+      [
+        "TypeError in ConsoleSettings",
+        109
+      ],
+      [
+        "TypeError in HTMLPreview",
+        35
+      ],
+      [
+        "InternalError in ResponsePanel",
+        18
+      ],
+      [
+        "TypeError in MenuButton",
+        16
+      ],
+      [
+        "TypeError in ResponsePanel",
+        12
+      ],
+      [
+        "undefined in JSTerm",
+        11
+      ],
+      [
+        "undefined in Connect(MonitorPanel)",
+        11
+      ],
+      [
+        "TypeError in WelcomeBox",
+        7
+      ],
+      [
+        "undefined in RequestListContentComponent",
+        7
+      ],
+      [
+        "InternalError in HTMLPreview",
+        6
+      ]
+    ]
+  },
+  "server": {
+    "total": 2958,
+    "top": [
+      [
+        "TypeError @ WeakMapMap.js: set",
+        999
+      ],
+      [
+        "SecurityError @ document-events.js: sendQuery/<",
+        852
+      ],
+      [
+        "TypeError @ event-collector.js: getDOMListeners",
+        296
+      ],
+      [
+        "TypeError @ console-messages.js: sendQuery/<",
+        152
+      ],
+      [
+        "out of memory @ unknown: sendQuery/<",
+        134
+      ],
+      [
+        "InvalidStateError @ unknown: sendQuery/<",
+        77
+      ],
+      [
+        "TypeError @ document-events.js: sendQuery/<",
+        58
+      ],
+      [
+        "Error @ FrontClassWithSpec.js: generateRequestMethods/</frontProto[name]",
+        40
+      ],
+      [
+        "out of memory @ unknown: onPacket/<",
+        33
+      ],
+      [
+        "Error @ Front.js: baseFrontClassDestroy",
+        30
+      ]
+    ]
+  }
+}

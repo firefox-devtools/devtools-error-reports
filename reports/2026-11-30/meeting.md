@@ -1,0 +1,5 @@
+- Toolbox errors ([dashboard](https://sql.telemetry.mozilla.org/dashboard/devtools-toolbox-errors)):
+  - **Startup errors** ([full report](https://github.com/firefox-devtools/devtools-error-reports/blob/main/reports/2026-11-30/server.md)): 2338 errors (+638 vs 2026-11-24). Top issues: ReferenceError @ devtools-server.js: sendQuery/< (870, was 114), SecurityError @ document-events.js: sendQuery/< (723, was 754), out of memory @ unknown: sendQuery/< (125, was 92).
+    - **TODO**: comment on the trend.
+  - **Component errors** ([full report](https://github.com/firefox-devtools/devtools-error-reports/blob/main/reports/2026-11-30/component.md)): 512 errors (+107 vs 2026-11-24). Top issues: TypeError in ConsoleSettings (199, was 120), Invariant Violation in AnimationListContainer (131, was 137), TypeError in HTMLPreview (20, was 20).
+    - **TODO**: comment on the trend.

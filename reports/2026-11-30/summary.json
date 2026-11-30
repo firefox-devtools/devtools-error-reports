@@ -1,0 +1,92 @@
+{
+  "server": {
+    "total": 2338,
+    "top": [
+      [
+        "ReferenceError @ devtools-server.js: sendQuery/<",
+        870
+      ],
+      [
+        "SecurityError @ document-events.js: sendQuery/<",
+        723
+      ],
+      [
+        "out of memory @ unknown: sendQuery/<",
+        125
+      ],
+      [
+        "TypeError @ console-messages.js: sendQuery/<",
+        107
+      ],
+      [
+        "out of memory @ unknown: onPacket/<",
+        72
+      ],
+      [
+        "TypeError @ document-events.js: sendQuery/<",
+        55
+      ],
+      [
+        "TypeError @ WeakMapMap.js: set",
+        54
+      ],
+      [
+        "InvalidStateError @ unknown: sendQuery/<",
+        39
+      ],
+      [
+        "TypeError @ window-global.js: sendQuery/<",
+        37
+      ],
+      [
+        "Error @ FrontClassWithSpec.js: generateRequestMethods/</frontProto[name]",
+        27
+      ]
+    ]
+  },
+  "component": {
+    "total": 512,
+    "top": [
+      [
+        "TypeError in ConsoleSettings",
+        199
+      ],
+      [
+        "Invariant Violation in AnimationListContainer",
+        131
+      ],
+      [
+        "TypeError in HTMLPreview",
+        20
+      ],
+      [
+        "undefined in RequestListContentComponent",
+        19
+      ],
+      [
+        "undefined in JSTerm",
+        9
+      ],
+      [
+        "undefined in Connect(MonitorPanel)",
+        8
+      ],
+      [
+        "undefined in ResponsePanel",
+        8
+      ],
+      [
+        "TypeError in KeyframesProgressBar",
+        6
+      ],
+      [
+        "TypeError in RequestListColumnWaterfall",
+        5
+      ],
+      [
+        "TypeError in WelcomeBox",
+        5
+      ]
+    ]
+  }
+}

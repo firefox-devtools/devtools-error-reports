@@ -1,0 +1,92 @@
+{
+  "server": {
+    "total": 1805,
+    "top": [
+      [
+        "SecurityError @ document-events.js: sendQuery/<",
+        724
+      ],
+      [
+        "ReferenceError @ devtools-server.js: sendQuery/<",
+        221
+      ],
+      [
+        "out of memory @ unknown: sendQuery/<",
+        178
+      ],
+      [
+        "TypeError @ console-messages.js: sendQuery/<",
+        112
+      ],
+      [
+        "out of memory @ unknown: onPacket/<",
+        78
+      ],
+      [
+        "InvalidStateError @ unknown: sendQuery/<",
+        69
+      ],
+      [
+        "TypeError @ document-events.js: sendQuery/<",
+        57
+      ],
+      [
+        "TypeError @ WeakMapMap.js: set",
+        41
+      ],
+      [
+        "TypeError @ custom-element-watcher.js: _shouldWatchDefinition",
+        31
+      ],
+      [
+        "Error @ FrontClassWithSpec.js: generateRequestMethods/</frontProto[name]",
+        29
+      ]
+    ]
+  },
+  "component": {
+    "total": 430,
+    "top": [
+      [
+        "Invariant Violation in AnimationListContainer",
+        128
+      ],
+      [
+        "TypeError in ConsoleSettings",
+        115
+      ],
+      [
+        "undefined in RequestListContentComponent",
+        19
+      ],
+      [
+        "undefined in Connect(MonitorPanel)",
+        13
+      ],
+      [
+        "TypeError in HTMLPreview",
+        12
+      ],
+      [
+        "TypeError in MenuButton",
+        12
+      ],
+      [
+        "TypeError in ToolboxToolbar",
+        12
+      ],
+      [
+        "InternalError in Connect(MonitorPanel)",
+        10
+      ],
+      [
+        "TypeError in ResponsePanel",
+        9
+      ],
+      [
+        "TypeError in RequestListColumnWaterfall",
+        5
+      ]
+    ]
+  }
+}
